@@ -1,0 +1,28 @@
+2026-03-26 17:19:12,088 - INFO - Starting web scraping...
+2026-03-26 17:19:18,871 - INFO - Web scraping completed successfully
+2026-03-26 17:19:18,879 - INFO - Starting web scraping...
+2026-03-26 17:19:25,730 - INFO - Web scraping completed successfully
+2026-03-26 17:19:25,732 - INFO - Starting data cleaning...
+2026-03-26 17:19:25,734 - INFO - Cleaned dataset shape: (100, 3)
+2026-03-26 17:19:25,735 - INFO - Remaining missing values:
+title     0
+price     0
+rating    0
+dtype: int64
+2026-03-26 17:19:25,736 - INFO - Data cleaning completed successfully
+2026-03-26 17:19:25,742 - INFO - Pipeline started
+2026-03-26 17:19:25,744 - INFO - Starting web scraping...
+2026-03-26 17:19:32,452 - INFO - Web scraping completed successfully
+2026-03-26 17:19:32,454 - INFO - Saving data to webdata/raw/books_raw.csv...
+2026-03-26 17:19:32,460 - INFO - Data successfullly saved to webdata/raw/books_raw.csv
+2026-03-26 17:19:32,460 - INFO - Starting data cleaning...
+2026-03-26 17:19:32,464 - INFO - Cleaned dataset shape: (100, 3)
+2026-03-26 17:19:32,466 - INFO - Remaining missing values:
+title     0
+price     0
+rating    0
+dtype: int64
+2026-03-26 17:19:32,466 - INFO - Data cleaning completed successfully
+2026-03-26 17:19:32,466 - INFO - Saving data to webdata/processed/books_clean.csv...
+2026-03-26 17:19:32,471 - INFO - Data successfullly saved to webdata/processed/books_clean.csv
+2026-03-26 17:19:32,471 - INFO - Pipeline completed successfully
